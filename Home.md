@@ -1,6 +1,5 @@
 Welcome to the gores wiki!
 ```
-```
 gores.Launch(config, &tasks)
     |
     V
@@ -50,5 +49,4 @@ gores.Launch(config, &tasks)
         V
         // 从 Redis 队里中取消息，进行分发数据
         disp.dispatch(workers)
-```
 ```
